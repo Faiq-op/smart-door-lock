@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; background: #f4f4f5; color: #18181b; margin: 0; }
+main { max-width: 360px; margin: 40px auto; padding: 16px; text-align: center; }
+input, button { display: block; width: 100%; box-sizing: border-box; margin: 8px 0; padding: 12px; font-size: 16px; }
+button { background: #a4123f; color: white; border: 0; border-radius: 6px; }
+#status { font-weight: bold; }
